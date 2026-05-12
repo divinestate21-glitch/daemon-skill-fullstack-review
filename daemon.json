@@ -1,0 +1,17 @@
+{
+  "name": "fullstack-review",
+  "id": "fullstack-review",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Comprehensive full-stack code review covering security, performance, React, API design, database patterns, and DevOps",
+  "author": "Vickson Enterprises",
+  "activation": {
+    "keywords": ["review", "audit", "check", "security", "performance", "optimize", "refactor", "best practices", "code quality"],
+    "trigger_phrases": ["review this", "check my code", "audit this", "is this secure", "how can I improve", "what's wrong with"],
+    "always_active": false
+  },
+  "injection": {
+    "file": "SKILL.md",
+    "max_tokens": 3000
+  }
+}
